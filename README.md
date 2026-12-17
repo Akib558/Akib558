@@ -1,42 +1,14 @@
-<div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Hi, I’m Akib — full-stack developer building web products, mobile apps, and open-source tools" />
+<img src="./assets/banner.svg" width="100%" alt="Full-stack developer in Dhaka. .NET, Angular, Flutter, Go." />
 
-  <br />
+[Portfolio](https://saidulakib.dev) · [Writing](https://blog.saidulakib.dev) · [LinkedIn](https://www.linkedin.com/in/akib99/) · [Email](mailto:saidulislamakib99@gmail.com) · [LeetCode](https://leetcode.com/akib99/)
 
-  <kbd>&nbsp;&nbsp;<strong><a href="https://saidulakib.dev">Portfolio ↗</a></strong>&nbsp;&nbsp;</kbd>&nbsp; <kbd>&nbsp;&nbsp;<strong><a href="https://blog.saidulakib.dev">Writing ↗</a></strong>&nbsp;&nbsp;</kbd>&nbsp; <kbd>&nbsp;&nbsp;<strong><a href="https://www.linkedin.com/in/akib99/">LinkedIn ↗</a></strong>&nbsp;&nbsp;</kbd>&nbsp; <kbd>&nbsp;&nbsp;<strong><a href="mailto:saidulislamakib99@gmail.com">Email ↗</a></strong>&nbsp;&nbsp;</kbd>
-</div>
+I build web products with .NET and Angular, mobile apps with Flutter, and terminal tools with Go. I like owning the whole path, from the database and API to the final interface.
 
-<br />
+### Selected work
 
-### About
-
-- Full-stack developer based in Dhaka.
-- Mostly building with .NET and Angular.
-- Using Flutter for apps and Go for terminal tools.
-
-### What keeps me building
-
-- I like owning the whole path—from the database and API to the final interface.
-- Side projects help me learn beyond my everyday stack.
-- I would rather ship a small, useful thing than leave a larger idea unfinished.
-- Numora made it to Google Play.
-- docker-tui grew from a tool for my own workflow into an open-source project.
-- I write down lessons worth keeping at [akib.blog](https://blog.saidulakib.dev).
-
-### This week
-
-<!--START_SECTION:waka-->
-
-```txt
-Total Time: 0 secs
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
-<br />
-
-<p align="center">
-  <a href="https://leetcode.com/dekacore/">LeetCode</a>
-</p>
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [docker-tui](https://github.com/Akib558/docker-tui) | Keyboard-first terminal UI for Docker | Go |
+| [Numora](https://play.google.com/store/apps/details?id=com.numora.numora) | Merge-number puzzle game on Google Play | Flutter, Flame |
+| [akib.blog](https://blog.saidulakib.dev) | Blog with its API and front end in one Docker image | .NET, Angular, PostgreSQL |
+| [TaskFlow](https://github.com/Akib558/TaskFlow) | Task management app | .NET, Angular |

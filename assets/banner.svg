@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Full-stack developer in Dhaka. .NET, Angular, Flutter, Go.">
+  <style>
+    :root {
+      --canvas: #fbfaf7;
+      --ink: #171717;
+      --muted: #626262;
+      --line: #dedbd4;
+      --accent: #a84e28;
+    }
+
+    .sans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #0d1117;
+        --ink: #f0f3f6;
+        --muted: #9198a1;
+        --line: #30363d;
+        --accent: #d08a64;
+      }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="149" rx="16" fill="var(--canvas)" stroke="var(--line)" />
+
+  <g class="sans">
+    <text x="40" y="52" fill="var(--accent)" font-size="11" font-weight="700" letter-spacing="2.2">WEB &#183; MOBILE &#183; TERMINAL</text>
+    <text x="40" y="94" fill="var(--ink)" font-size="30" font-weight="600" letter-spacing="-0.6">Full-stack developer in Dhaka.</text>
+    <text x="40" y="122" fill="var(--muted)" font-size="14">.NET &#183; Angular &#183; Flutter &#183; Go</text>
+  </g>
+</svg>
